@@ -11,6 +11,10 @@
 - MarkDown
 
 ## Merci de visiter ma page
+| Projets |
+|---|---|---|---|---|---|
+|ma page perso | https://ronan-pixel.github.io/Page-Perso/ |
+|explorateur musees- affiche les noms des musees de bretagne | https://ronan-pixel.github.io/explorateur-musees/ | 
 
 <!--
 **ronan-pixel/ronan-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
